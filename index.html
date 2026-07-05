@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fil">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metamin</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #e5e7eb;
+        padding: 1rem;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 1rem;
+        padding: 2.5rem 2rem;
+        max-width: 420px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      }
+
+      .question {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #111827;
+        margin-bottom: 2rem;
+        line-height: 1.4;
+      }
+
+      .buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+      }
+
+      .btn {
+        flex: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        padding: 0.875rem 1rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #ffffff;
+        border: none;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        text-decoration: none;
+        transition: opacity 0.2s ease, transform 0.15s ease;
+      }
+
+      .btn:hover {
+        opacity: 0.9;
+        transform: translateY(-1px);
+      }
+
+      .btn:active {
+        transform: translateY(0);
+      }
+
+      .btn-male {
+        background: #2563eb;
+      }
+
+      .btn-female {
+        background: #db2777;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <p class="question">IKAW BA AY LALAKI O BABAE?</p>
+      <div class="buttons">
+        <a href="https://www.jl89fb05.sbs/?ch=8b5a10c7ba" class="btn btn-male">👨 LALAKI</a>
+        <a href="https://www.jl89fb05.sbs/?ch=8b5a10c7ba" class="btn btn-female">👩 BABAE</a>
+      </div>
+    </div>
+  </body>
+</html>
